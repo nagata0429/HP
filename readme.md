@@ -64,4 +64,4 @@ npm run phpunit
 npm run dist
 ```
 
-出力先のフォルダ名を変更したい場合は package.json の dist/lightning-child/ の記述を変更してください。
+出力先のフォルダ名を変更したい場合は package.json の dist/lightning-child/ の記述を変更してください。aaaa
